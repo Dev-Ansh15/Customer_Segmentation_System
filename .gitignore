@@ -1,0 +1,111 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+.env.local
+
+# Environment variables and secrets
+.env
+*.env
+.env.production
+.env.development
+config.local.py
+secrets.json
+
+# API Keys and sensitive data
+*_key.txt
+*_secret.txt
+api_keys/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector Database
+chroma_db/
+faiss_index/
+*.index
+embeddings/
+
+# Uploaded documents and data
+uploads/
+documents/
+data/
+*.pdf
+*.docx
+*.txt
+*.csv
+*.xlsx
+
+# Model files (large files)
+models/
+*.bin
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+__pycache__/
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# FastAPI
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+~*
